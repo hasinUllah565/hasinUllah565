@@ -1,9 +1,9 @@
-<h1 align="center">Hasin Ullah</h1>
+<h1 align="center">Tawab Ullah</h1>
 <h3 align="center">DevOps Engineer | Cloud Enthusiast</h3>
 
 Hi there! 👋 Welcome to my GitHub Profile.
 
-I'm **Hasin Ullah**, a DevOps Engineer passionate about automation, cloud platforms, and building production-ready systems.
+I'm **Tawab Ullah**, a DevOps Engineer passionate about automation, cloud platforms, and building production-ready systems.
 
 ---
 
@@ -12,7 +12,7 @@ I'm **Hasin Ullah**, a DevOps Engineer passionate about automation, cloud platfo
 - 👯 Looking to collaborate on **DevOps Projects**
 - 🤝 Open to help with **Linux, Docker, Git, CICD**
 - 💬 Ask me about **DevOps, Docker, Kubernetes, Linux Administration**
-- 📫 Reach me at: **hassanullah9523@gmail.com** | **+92-3408118952**
+- 📫 Reach me at: **tawabullah46@gmail.com** | **+92-3429576532**
 
 ---
 
@@ -39,12 +39,12 @@ I'm **Hasin Ullah**, a DevOps Engineer passionate about automation, cloud platfo
 ---
 
 ## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=HasinUllah565&show_icons=true&theme=dark)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=TawabUllah532&show_icons=true&theme=dark)
 
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HasinUllah565&layout=compact&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TawabUllah532&layout=compact&theme=dark)
 
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=hassinullah565&label=Profile%20Views&color=green&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=TawabUllah532&label=Profile%20Views&color=green&style=flat" />
